@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build output (create it with build_exe.bat; share it via GitHub Releases instead)
+build/
+dist/
+*.spec
+
+# Your private data: NEVER upload these
+.safevault/
+*.dat
+settings.json
+last_user.txt
+
+# Passwords exported from Chrome
+*.csv
+
+# Editors / system
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
